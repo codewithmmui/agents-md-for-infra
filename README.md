@@ -59,6 +59,8 @@ Templates for Pulumi, CDK, Packer, Argo CD or your favourite tool are very welco
 
 ## More from me
 
+- [k8s-troubleshooting-playbook](https://github.com/codewithmmui/k8s-troubleshooting-playbook) - Step-by-step fixes for common Kubernetes errors.
+- [devops-scenario-interviews](https://github.com/codewithmmui/devops-scenario-interviews) - Real-world DevOps interview scenarios with model answers.
 - [awesome-ai-devops](https://github.com/codewithmmui/awesome-ai-devops) - 43 open-source AI tools for DevOps, SRE and Kubernetes.
 - [devops-ai-prompts](https://github.com/codewithmmui/devops-ai-prompts) - Copy-paste prompts for Kubernetes, Terraform, CI/CD and incidents.
 
